@@ -27,5 +27,8 @@ Neovim configuration layout
        └── ...
 --]]
 
+-- Experimental message and command-line UI (`:help ui2`)
+require("vim._core.ui2").enable({})
+
 require("core")
 require("plugins")
