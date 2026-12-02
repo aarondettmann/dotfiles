@@ -59,6 +59,9 @@ opt.splitbelow = true
 opt.inccommand = "split"
 opt.confirm = true
 
+-- Default is `inline:char`
+opt.diffopt:append("inline:word")
+
 -- ~~~~~~~~~~ Folding ~~~~~~~~~~
 -- Folds follow the Treesitter syntax tree (`za` toggles, `zM` closes all,
 -- `zR` opens all). Buffers without a parser have no folds. Start level 99
