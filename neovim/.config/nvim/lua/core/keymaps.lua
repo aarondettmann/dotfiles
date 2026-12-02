@@ -109,6 +109,9 @@ end, {
 vim.cmd.packadd("nvim.undotree")
 vim.keymap.set("n", "<leader>u", "<cmd>Undotree<CR>", { desc = "Toggle undo tree" })
 
+-- Builtin directory diff, `:DiffTool` (`:help package-difftool`)
+vim.cmd.packadd("nvim.difftool")
+
 vim.keymap.set("n", "<leader>c", "ggg?G", { desc = "ROT13 buffer" })
 
 vim.api.nvim_create_user_command("Floaterminal", toggle_terminal, {
