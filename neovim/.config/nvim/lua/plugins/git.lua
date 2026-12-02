@@ -61,7 +61,7 @@ vim.keymap.set("n", "<leader>gg", function()
       -- Esc belongs to lazygit; the global terminal mapping (core/keymaps.lua)
       -- would leave terminal mode instead
       on_buf = function(self)
-        vim.keymap.set("t", "<Esc>", "<Esc>", { buffer = self.buf })
+        vim.keymap.set("t", "<Esc>", "<Esc>", { buf = self.buf })
       end,
     },
   })
